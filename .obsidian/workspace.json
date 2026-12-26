@@ -126,7 +126,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "routes/03-school-lab.md",
+                "file": "notes/technical-notes.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -145,7 +145,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "routes/03-school-lab.md",
+                "file": "notes/technical-notes.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -188,7 +188,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "routes/03-school-lab.md",
+                "file": "notes/technical-notes.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -216,10 +216,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "172ab81b81ac245c",
+  "active": "afa8620f6b69f9f4",
   "lastOpenFiles": [
-    "notes/technical-notes.md",
     "routes/03-school-lab.md",
+    "notes/technical-notes.md",
     "routes/02-outsourcing.md",
     "routes/01-hospital.md"
   ]
