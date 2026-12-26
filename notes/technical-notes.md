@@ -43,6 +43,16 @@
 
 基因型不能单独决定饮酒反应或安全饮酒量。
 
+#### rs671 与其他 ALDH2 变异
+
+- rs671 是东亚人群中常见且研究充分的 ALDH2 功能变异，并非唯一变异。
+- ClinVar 收录变异与临床意义的提交记录；dbSNP 收录短遗传变异。数据库中有记录不等于该变异影响酶活性，且同一变异可有多个提交记录。
+- 2024 年研究报告其他可影响 ALDH2 催化功能的变异：rs747096195（p.Arg101Gly）、rs190764869（p.Arg114Trp）。
+- 普通 PCR + Sanger 的分析范围是成功扩增并获得高质量测序的片段，可同时看到片段内其他可辨识变异；不能排除片段外的变异、等位基因脱落或普通 Sanger 不适合识别的结构变异。
+- 若扩大检测目标，可比较多位点分型、多个编码外显子测序及更广范围的基因测序；后者必须明确覆盖区域与可识别的变异类型。现有实验仍以 rs671 为目标，尚未决定扩大范围。
+
+参考：[ClinVar 数据库说明](https://www.ncbi.nlm.nih.gov/clinvar/intro/)、[Rwere et al., 2024](https://pubmed.ncbi.nlm.nih.gov/39075523/)。
+
 参考：[NCBI ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/variation/18390/?term=rs671)。
 
 #### NCBI 序列浏览
