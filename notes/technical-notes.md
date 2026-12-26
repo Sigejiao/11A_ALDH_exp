@@ -106,6 +106,9 @@
 - 主要用于 RNA 提取，也可通过相应方法回收 DNA。
 - 此前操作中使用的实际试剂及核酸类别待核实。
 - 有危险化学品和废液处置要求。
+- 经典 TRI Reagent DNA 回收方案另需配套试剂，并非单瓶即可完成。残余苯酚是潜在的 PCR 抑制物。厂家经典 DNA 回收方案指出在 DNA 含量超过 10 μg 的样本上表现较好；本项目少量口腔细胞样本是否适合该方案尚待验证，不能直接套用 RNA 提取流程。
+- 用户提供的新条件：国产小瓶 TRIzol 约 50 元，学校已有通风橱。价格、产品型号、DNA 回收适用性尚未核实；全成本还取决于配套试剂及危化品废弃物处理。仅在教师确认化学安全条件并负责危险试剂操作、学校批准后，才作为低成本备选评估。
+- 参考：[Thermo Fisher TRI Reagent DNA/Protein Isolation](https://www.thermofisher.com/us/en/home/references/protocols/nucleic-acid-purification-and-analysis/dna-extraction-protocols/tri-reagent-dna-protein-isolation-protocol.html)、[TRIzol 安全数据表](https://assets.thermofisher.com/TFS-Assets%2FLSG%2FSDS%2F15596018_MTR-EULT_BE.pdf)。
 
 ### 2.3 Chelex 法（其他路线）
 
@@ -133,7 +136,7 @@
 
 ### 2.5 设备约束与路线选择
 
-- 当前学校在 DNA 提取环节最多提供离心机，其余自备。必须核实离心机是否为适配微量离心管的型号、可达到说明书规定的相对离心力（RCF，×g），而非仅比较 rpm。
+- 当前学校在 DNA 提取环节最多提供离心机，其余自备；另已确认学校有通风橱（是否获准用于相关危化品待确认）。必须核实离心机是否为适配微量离心管的型号、可达到说明书规定的相对离心力（RCF，×g），而非仅比较 rpm。
 - 立项优先考察小包装、适用唾液或口腔拭子的快速裂解试剂；若验证失败或需要更稳定纯化的 DNA，再考虑完整硅胶膜柱试剂盒。Chelex 为另一个待核实备选，不自动假定其首次采购更便宜。
 - 柱法示例：天根 DP322-02，目录价 520 元/50 次，含 Proteinase K、吸附柱等，另需无水乙醇、匹配的移液、混匀、恒温加热及离心设备。试剂盒标称平均约 10.4 元/次，不等于少量样本的实际首次采购成本。
 - 参考：[天根 DP322](https://www.tiangen.com/content/details_40_23488.html)、[厂家说明书](https://www.tiangen.com/upload/file/20251111/20251111134524_41048.pdf)。
