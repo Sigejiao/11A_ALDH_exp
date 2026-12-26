@@ -45,6 +45,16 @@
 
 参考：[NCBI ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/variation/18390/?term=rs671)。
 
+#### NCBI 序列浏览
+
+- Graphics：图形化展示参考序列及功能注释（基因、蛋白质编码区域、外显子、功能结构域、修饰和已知变异）。横轴属于当前序列记录的坐标体系。
+- FASTA：标题行（> 开头）及原始核苷酸序列；参考 mRNA 一般用 T 表示 U。
+- GenBank：包含序列身份、FEATURES 注释（如 CDS、exon）和 ORIGIN 原始序列。
+- 在 Graphics 中使用 Zoom to Sequence（A/T/G/C 图标）或放大所选区间可查看单个碱基。
+- NM_000690.4 为成熟 mRNA 参考序列，含 UTR 而不含已剪除的内含子；转录本坐标不等于 c. 编码坐标或染色体坐标。基因组 DNA PCR 应在基因组参考序列中查看 rs671 两侧序列，不能直接将剪接后的 mRNA 当作实际模板。
+
+参考：[NCBI NM_000690.4](https://www.ncbi.nlm.nih.gov/nucleotide/NM_000690.4)、[Sequence Viewer 操作指南](https://www.ncbi.nlm.nih.gov/tools/sviewer/navigation/)。
+
 ## 1. 取样
 
 - 口腔上皮细胞：含有细胞核及基因组 DNA。
