@@ -14,9 +14,7 @@
   - 定位：线粒体基质；是乙醇代谢产生乙醛的主要清除酶。
 - ALDH1A1（常称 ALDH1）：Aldehyde dehydrogenase 1 family member A1，醛脱氢酶 1A1。
   - 定位：细胞质基质；由 9 号染色体上的 ALDH1A1 基因编码。
-  - 功能：氧化乙醛及其他醛，对乙醛的亲和力低于 ALDH2；也能催化视黄醛氧化为视黄酸，参与基因表达与细胞分化调节。
-  - ALDH1 家族的其他成员：ALDH1A2、ALDH1A3、ALDH1B1。
-  - 与 ALDH2 是不同基因编码的同工酶；ALDH2 活性低时，其他醛脱氢酶不能充分代偿。
+  - 功能：辅助氧化乙醛
 
 参考：[NCBI ALDH1A1](https://www.ncbi.nlm.nih.gov/gene/216)、[ALDH 家族综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC4128326/)。
 
