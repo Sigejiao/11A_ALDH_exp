@@ -246,10 +246,23 @@
 - 利用限制性内切酶切割差异，再通过凝胶电泳区分基因型。
 - 与普通 PCR 后直接电泳不同，需要验证针对 rs671 的酶切方案。
 
-#### 等位基因特异性 PCR
+#### 等位基因特异性 PCR（AS-PCR / ARMS-PCR）
 
-- 使 PCR 的扩增结果依赖于目标等位基因，再依据特定条带组合分型。
-- 需要专门的引物设计与验证。
+- AS-PCR：Allele-specific PCR，等位基因特异性 PCR；ARMS：Amplification refractory mutation system，扩增阻滞突变系统。
+- 原理：DNA 聚合酶从引物 3′ 端延伸。特异引物的 3′ 末端与目标等位基因配对，末端错配通常降低扩增效率，但不能保证完全不扩增。
+- 双管方案：同一 DNA 样本分别使用 G 特异性引物与共用引物、A 特异性引物与共用引物完成两次 PCR，再电泳判读。
+
+| G 特异产物 | A 特异产物 | 判型（对照及条带均合格时） |
+|---|---|---|
+| 有 | 无 | GG |
+| 有 | 有 | GA |
+| 无 | 有 | AA |
+| 无 | 无 | 无效结果 |
+
+- 无条带也可能是反应失败；需要独立扩增内控、已知基因型对照及无模板对照，验证引物不会交叉扩增。
+- 优点：无需 Sanger 测序即可对已知 rs671 分型；不能发现未预设的其他变异。
+- Tetra-primer ARMS-PCR（四引物扩增阻滞突变系统）：可在单管中设计不同长度的 G/A 特异产物与外引物内控产物，通过电泳区分；已有 ALDH2 rs671 研究实例，学校实验尚未验证该方案。
+- 参考：[Genotyping of Single Nucleotide Substitutions](https://pmc.ncbi.nlm.nih.gov/articles/PMC1390795/)、[ALDH2 rs671 四引物 ARMS-PCR 研究](https://e-century.us/files/ijcem/10/3/ijcem0045624.pdf)。
 
 #### TaqMan qPCR
 
